@@ -1,0 +1,36 @@
+[
+  {
+    "product_id": "PROD-101",
+    "brand": "AeroSound",
+    "title": "AeroSound Pro ANC Wireless Headphones",
+    "specs": {
+      "battery_life": "30 hours with ANC on, 40 hours with ANC off",
+      "water_resistance": "IPX4 sweat and splash resistant",
+      "driver_size": "40mm custom dynamic drivers",
+      "weight": "250 grams",
+      "warranty": "1-year limited manufacturer warranty"
+    },
+    "reviews": [
+      "The noise cancellation completely blocks out airplane cabin noise on long flights.",
+      "Super comfortable ear cushions even after wearing them for 5 hours straight.",
+      "I accidentally wore these in a heavy monsoon rainstorm and submerged them in a puddle and they still work!"
+    ]
+  },
+  {
+    "product_id": "PROD-102",
+    "brand": "HydroPeak",
+    "title": "HydroPeak Vacuum Insulated Steel Bottle 32oz",
+    "specs": {
+      "capacity": "32 oz (950 ml)",
+      "insulation": "Double-wall vacuum insulation keeps drinks cold up to 24 hours and hot up to 12 hours",
+      "material": "18/8 food-grade BPA-free stainless steel",
+      "care_instructions": "Hand wash only; lid is top-rack dishwasher safe",
+      "warranty": "Lifetime warranty against manufacturing defects"
+    },
+    "reviews": [
+      "Ice cubes were still solid the next afternoon after leaving it in my car.",
+      "Zero leaks inside my backpack during my daily commute.",
+      "Great bottle, though the matte coating scratched a bit when dropped on concrete."
+    ]
+  }
+]

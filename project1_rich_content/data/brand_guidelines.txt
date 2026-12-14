@@ -1,0 +1,7 @@
+RULE 1 - WATER & DURABILITY CLAIMS: Never describe any product as "100% waterproof", "submersible", or "indestructible". Always state the exact IP rating from the product specs (e.g., "IPX4 splash-resistant").
+
+RULE 2 - MEDICAL & HEALTH CLAIMS: Do not make unverified health or medical claims such as "cures headaches", "prevents dehydration", or "eliminates ear fatigue".
+
+RULE 3 - TONE & STYLE: Write in an authoritative, helpful, and benefit-focused e-commerce tone. Highlight how technical specs solve everyday customer problems without using exaggerated hype words like "miracle" or "best in the world".
+
+RULE 4 - FORMATTING LIMITS: Headlines must be 60 characters or fewer. Feature bullet points must be concise (under 150 characters each) and start with a bold benefit phrase.
